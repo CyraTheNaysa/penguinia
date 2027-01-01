@@ -16,93 +16,147 @@ const questions = [
     {
         question: "A human approaches you. What is your first thought?",
         options: [
-            {text: "do they have fish????????? me want",type: "gentoo"},
-            {text: "Gentleman please maintain a respectful distance.",type: "emperor"},
-            {text: "Interesting. I shall observe them",type:"adelie"},
-            {text: "new friend??????????? friend! :D", type:"little"}
+            {text: "do they have fish????????? me want",type: "silly"},
+            {text: "Gentleman please maintain a respectful distance.",type: "cool"},
+            {text: "Interesting. I shall observe them",type:"explorer"},
+            {text: "new friend??????????? friend! :D", type:"sleepy"}
         ]
     },
     {
         question: "You wake up in the morning...and its really cold. What do you do?",
         options:[
-            {text: "Yeah no Im going back to bed", type:"emperor"},
-            {text: "Time for an adventure!! more fish to find", type:"gentoo"},
-            {text: "Find my friends and bother them >:)", type:"adelie"},
-            {text: "Order everyone to cuddle up and stay warm together", type:"king"}
+            {text: "Yeah no Im going back to bed", type:"sleepy"},
+            {text: "Time for an adventure!! more fish to find", type:"explorer"},
+            {text: "Find my friends and bother them >:)", type:"silly"},
+            {text: "Order everyone to cuddle up and stay warm together", type:"cowboy"}
         ]
     },
     {
         question: "Your colony has an important meeting..you.....",
         options:[
-            {text: "Everyone must listen to me!!", type:"emperor"},
-            {text: "..huh? what meeting? I was enjoying my fish", type:"king"},
-            {text: "anyone want fish? I have a lot!! let's share", type:"little"},
-            {text: "Get distracted halfway throught and start watching the beautiful looking rock", type: "gentoo"}
+            {text: "Everyone must listen to me!!", type:"cowboy"},
+            {text: "..huh? what meeting? I was enjoying my fish", type:"silly"},
+            {text: "anyone want fish? I have a lot!! let's share", type:"cool"},
+            {text: "Get distracted halfway throught and start watching the beautiful looking rock", type: "silly"}
         ]
     },
     {
         question: "Someone steals your favorite rock!!! what will you do?",
         options:[
-            {text: "I demand explanations!", type:"adelie"},
-            {text: "I will chase them down and retrieve it!", type:"king"},
-            {text: "Find another rock...it is what it is", type:"little"},
-            {text: "d e a t h   p e n a l t y", type:"gentoo"}
+            {text: "I demand explanations!", type:"cool"},
+            {text: "I will chase them down and retrieve it!", type:"cowboy"},
+            {text: "Find another rock...it is what it is", type:"explorer"},
+            {text: "d e a t h   p e n a l t y", type:"silly"}
         ]
     },
     {
         question: "You have free time, what will you spend it with?",
         options:[
-            {text: "Swimming and chase down pretty looking fish", type:"gentoo"},
-            {text: "Sleep", type:"king"},
-            {text: "talk to my friends!",type:"little"},
-            {text: "Watch my rocks so noone will steal them", type:"adelie"}
+            {text: "Swimming and chase down pretty looking fish", type:"silly"},
+            {text: "Sleep", type:"sleepy"},
+            {text: "talk to my friends!",type:"cowboy"},
+            {text: "Watch my rocks so noone will steal them", type:"cool"}
         ]
     },
     {
         question: "What do you think of hoomans?",
         options:[
-            {text: "Weird creatures, but they are interesting to watch", type:"king"},
-            {text: "a little too loud..", type:"emperor"},
-            {text: "Fish feeders!!!!", type:"gentoo"},
-            {text: "FRIENDS FRIENDS FRIENDS FRIENDS", type:"little"}
+            {text: "Weird creatures, but they are interesting to watch", type:"cool"},
+            {text: "a little too loud..", type:"sleepy"},
+            {text: "Fish feeders!!!!", type:"cool"},
+            {text: "FRIENDS FRIENDS FRIENDS FRIENDS", type:"silly"}
+        ]
+    },
+    {
+        question:"You discover an unexplored ice lands...What's your first move?",
+        options: [
+            {text: "Explore EVERYTHING.. what if there's a lot of fish hidden", type:"explorer"},
+            {text: "Establish a colony...I am the ruler now", type : "cowboy"},
+            {text: "Sleep on it to establish territory", type: "sleepy"},
+            {text: "Check if there's anything suspicious", type: "cool"}
+        ]
+    },
+    {
+        question: "Your friend is having a terrible day. What do you do?",
+        options: [
+            {text: "Listen to them and make sure they're okay", type: "cool"},
+            {text: "Kidnap them to go on an adventure!!!", type: "explorer"},
+            {text: "Make funny faces",type: "silly"},
+            {text: "Sit beside them. Maybe they need someone to listen", type:"sleepy"}
+        ]
+    },
+    {
+        question: "Congratulations! you're now the leader of your colony. Now what?",
+        options: [
+            {text: "Finally. My time has come. EVERYONE BOW TO MEEE", type: "cowboy"},
+            {text: "First things first, let's establish some proper rules....Game night every Friday", type: "cool"},
+            {text: "hah...what happened?", type:"sleepy"},
+            {text: "I have absolutely no idea what I'm doing, but LETS GOOOOO",type : "explorer"}
+        ]
+    },
+    {
+        question: "You find a mysterious shiny object buried in the snow. What do you do?",
+        options: [
+            {text: "Eat it to see if its delicious", type: "explorer"},
+            {text: "Inspect it carefully", type: "cool"},
+            {text: "Present it to the colony. Everyone must witness my discovery", type: "cowboy"},
+            {text: "Shit on it so noone will steal", type : "silly"}
+        ]
+    },
+    {
+        question: "If you could have one thing for the rest of your life, what would it be?",
+        options: [
+            {text: "Unlimited fish. DUH. Obviously???",type: "sleepy"},
+            {text: "A friend to do adventure with!", type: "explorer"},
+            {text: "A lifetime supply of interesting rocks to collect", type: "silly"},
+            {text: "Someone who actually cares about me", type: "cowboy"}
+        ]
+    },
+    {
+        question: "It's your birthday! noone remembers it though...",
+        options: [
+            {text: "it is???? I slept the entire day", type : "sleepy"},
+            {text: "It's okay! I'm going to celebrate it with my rock collection!", type: "silly"},
+            {text: "Just like last year, atleast I've expected it..", type: "cowboy"},
+            {text: "MY BIRTHDAY??? YAYYAYYAYAYAYAYAYAYAY!!!", type: "cool"}
         ]
     }
 ];
 const penguins = {
-    emperor: {
-        name: "Emperor penguin",
+    cool: {
+        name: "A Cool penguin",
         image: "cool.png",
         description: "You are composed, dependable, and surprisingly patient. While everyone is panicking, you are probably wondering why nobody planned ahead. The colony respects you....probably",
         strength: "Reliable, responsible, and absolutely excellent under intense pressure",
         weakness: "You can be a little too serious...relax it's not that deep bro.. you might also find it hard to delegate tasks",
         verdict: "An excellent and good penguin, but please try to trust others :D"
     },
-    king:{
-        name: "Cowboy penguin",
+    cowboy:{
+        name: "A Cowboy penguin",
         image: "cowboy.png",
         description: "You have a flair for the dramatic and an undeniable presence. You don't necessarily need attention, but you certainly know how to get it",
         strength: "Confident, bold, and the star of the show",
         weakness: "You might find the attention rather sickening",
         verdict: "A great penguin that will go down in history, we're lucky to have you"
     },
-    gentoo:{
-        name: "Explorer penguin",
+    explorer:{
+        name: "An Explorer penguin",
         image: "explorer.png",
         description: "Energetic, curious, and always ready for something new. You probably have seventeen unfinished projects and absolutely no intention of stopping",
         strength: "Curiousity, adaptability, and endless ethusiasm",
         weakness: "You love starting things rather than finishing them",
         verdict: "Pls don't go anywhere without telling us first, you've been missing for the third time this week"
     },
-    adelie:{
-        name: "Silly penguin",
+    silly:{
+        name: "A Silly penguin",
         image: "silly.png",
         description: "Bold, mischievous, and a little bit of a troublemaker. You have opinions about everything and aren't particularly interested in keeping them to yourself",
         strength: "Fearless and entertaining to be around",
         weakness: "You find it hard to follow a rule",
         verdict: "We have a 200 pages of a rulebook because of you..we like your spirit though (you've committed 72 crimes btw)"
     },
-    little:{
-        name: "Sleepy penguin",
+    sleepy:{
+        name: "A Sleepy penguin",
         image: "sleepy.png",
         description: "Small, friendly, and full of personality. You enjoy the little things and believe life is better when shared with good company",
         strength: "Kindness, warmth, and making everyone feel included :D",
@@ -114,11 +168,11 @@ const penguins = {
 let currentQuestion = 0;
 let selectedType = null;
 let scores = {
-    emperor: 0,
-    king: 0,
-    gentoo: 0,
-    adelie: 0,
-    little: 0
+    cool: 0,
+    cowboy: 0,
+    sleepy: 0,
+    silly: 0,
+    explorer: 0
 };
 
 startBtn.addEventListener("click", () => {
@@ -150,7 +204,7 @@ function showQuestion(){
     });
 }
 nextBtn.addEventListener("click", () => {
-    if (selectedType === null) return;
+    if (!selectedType || !scores.hasOwnProperty(selectedType)) return;
     scores[selectedType]++;
     currentQuestion++;
     if(currentQuestion < questions.length){
@@ -166,7 +220,8 @@ function start(){
     const messages =[
         "Dave is choking on a fish...",
         "Dave is being chased by a bear...",
-        "Dave is fighting for his life..."
+        "Dave is fighting for his life...",
+        "Dave is stuck in the ice..."
     ];
     let progress = 0;
     let messageIndex = 0;
