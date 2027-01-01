@@ -11,6 +11,7 @@ const progressBar = document.getElementById("progressBar");
 const loadingScreen= document.getElementById("loadingScreen");
 const loadingText = document.getElementById("loadingText");
 const loadingProgress = document.getElementById("loadingProgress");
+const downloadBtn = document.getElementById("downloadBtn");
 const questions = [
     {
         question: "A human approaches you. What is your first thought?",
@@ -158,6 +159,7 @@ nextBtn.addEventListener("click", () => {
         start();
     }
 });
+
 function start(){
     quizScreen.classList.add("hidden");
     loadingScreen.classList.remove("hidden");
@@ -168,9 +170,9 @@ function start(){
     ];
     let progress = 0;
     let messageIndex = 0;
-    loadingProgress.style.width ="0%";
+    loadingProgress.style.width = "0%";
     loadingText.textContent = messages[0];
-    const interval = setInterval(()=>{
+    const interval = setInterval(()=> {
         progress += 2;
         loadingProgress.style.width = `${progress}%`;
         if(progress % 20 === 0 && messageIndex < messages.length - 1){
@@ -211,4 +213,25 @@ restartBtn.addEventListener("click",() => {
     resultScreen.classList.add("hidden");
     welcomeScreen.classList.remove("hidden");
 });
-
+downloadBtn.addEventListener("click", async () =>{
+    const card = document.getElementById("resultCard");
+    downloadBtn.disabled = true;
+    downloadBtn.textContent = "working on it...";
+    try{
+        const canvas = await html2canvas(card,{
+            backgroundColor: "#ffffff",
+            scale: 2,
+            useCORS: true,
+            allowTaint: false
+        });
+        const link = document.createElement("a");
+        link.download = "whatpenguinami.png";
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+    }catch(error){
+        console.error("Download failed:", error);
+        alert("Dave found some problems and can't let you download it right now :C");
+    }
+    downloadBtn.disabled = false;
+    downloadBtn.textContent = "Download Result";
+})
