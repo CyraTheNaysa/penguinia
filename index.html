@@ -8,16 +8,12 @@
     </head>
     <body>
         <main class="container">
-            <header>
-                <img src="title.png" class="logo">
-            </header>
             <section class="welcome">
                 <div class="penguin">
-                    <img src="cool.png">
+                    <img src="title.png">
                 </div>
                 <div class="introduction">
-                    <p class="label">What penguin are you?</p>
-                    <p> Greetings penguins. We are the evaluation committee. We are here to investigate your personality.</p>
+                    <p class="hero">What penguin are you?</p>
                     <p> Answer these questions honestly >:c</p>
                     <button id="startBtn">Begin Evaluation</button>
                     <small>just for funsies dont take it seriously lol</small>
@@ -46,7 +42,11 @@
             </section>
             <section id="resultScreen" class="hidden">
                 <div id="resultCard">
-                    <p class="label">You are a....</p>
+                    <div class="Certificate-header">
+                        <p class="label">THIS CERTIFICATE OFFICIALLY CLASSIFY YOUR SPECIES</p>
+                        <p class="certificate-id">Checked and marked by Dave</p>
+                    </div>
+                    <p class="label">You are...</p>
                     <h2 id="resultName"></h2>
                     <img id="resultImage" src="">
                     <p id="resultDescription"></p>
@@ -62,6 +62,9 @@
                         <div class="verdict">
                             <h3>Results</h3>
                             <p id="resultVerdict"></p>
+                        </div>
+                        <div class="certificate-footer">
+                            <Span>EST. 2027</Span>
                         </div>
                     </div>
                 </div>

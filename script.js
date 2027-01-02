@@ -221,14 +221,18 @@ function start(){
         "Dave is choking on a fish...",
         "Dave is being chased by a bear...",
         "Dave is fighting for his life...",
-        "Dave is stuck in the ice..."
+        "Dave is stuck in the ice...",
+        "Dave is working on it...",
+        "Dave's computer just crashed, please wait...",
+        "hi im dave please save m-",
+        "Printing out your documents..."
     ];
     let progress = 0;
     let messageIndex = 0;
     loadingProgress.style.width = "0%";
     loadingText.textContent = messages[0];
     const interval = setInterval(()=> {
-        progress += 2;
+        progress += 1;
         loadingProgress.style.width = `${progress}%`;
         if(progress % 20 === 0 && messageIndex < messages.length - 1){
             messageIndex++;

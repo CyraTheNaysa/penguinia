@@ -7,7 +7,7 @@
 }
 
 h1,h2,h3{
-    font-family: "Fraunces", serif;
+    font-family: "DM Sans", serif;
     font-weight: 700;
 }
 
@@ -23,27 +23,31 @@ body{
 }
 
 .container{
-    max-width: 1000px;
-    margin: auto;
-    padding: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 5%;
+    box-sizing: border-box;
+    width: 100%;
 }
 
-header {
-    text-align: center;
-    margin-bottom: 35px;
-}
 .logo{
     width:220 px;
     max-width: 80%;
+    display: block;
 }
 
 .welcome{
-    display: flex;
+    width: 100%;
+    min-height: 65vh;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
     justify-content: center;
-    gap: 50px;
+    gap: 60px;
     background: white;
-    padding: 45px;
+    padding: 60px 8%;
+    margin: 0 auto;
     border-radius: 25px;
     box-shadow: 0 8px 25px rgba(0,0,0,0.06);
 }
@@ -56,25 +60,47 @@ header {
 .introduction {
     max-width: 450px;
 }
-
-.label{
-    color: #719eaf;
-    font-weight: 900;
-    font-size: 40px;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
+.introduction button{
+    margin-top: 15px;
+    transition: transform 0.2s ease;
 }
+
+.introduction button:hover{
+    transform: translateY(-3px);
+}
+.logo{
+    transition: transform 0.3s ease;
+}
+
+.logo:hover{
+    transform: rotate(-3deg) scale(1.03);
+}
+
 
 h1{
     font-size: 36px;
     line-height: 1.2;
     margin-bottom: 20px;
 }
+.hero {
+    font-family: "DM Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    color: #719eaf;
+    letter-spacing: -1.5px;
+    line-height: 0.9 !important;
+    margin-bottom: 25px;
+}
 .introduction p{
     line-height:1.8;
     margin-bottom: 15px;
 }
-
+.label{
+    color: #719eaf;
+    font-weight: 900;
+    letter-spacing: -1px;
+    font-size: 50px;
+}
 button{
     background: #354f60;
     color: white;
@@ -104,7 +130,6 @@ button:hover{
     background: white;
     padding: 40px;
     border-radius: 25px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.96);
 }
 #resultImage{
     width: 250px;
@@ -325,8 +350,38 @@ footer {
 
 #resultCard{
     background: #ffffff;
-    padding: 30px;
+    padding: 40px;
+    border-radius: 3px solid #354f60;
     border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.certificate-header{
+    border-bottom: 2px solid #eaf4f7;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+.certificate-header .label{
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+.certificate-id{
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: #899da6;
+    margin-top: 8px;
+}
+.certificate-footer{
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #eaf4f7;
+    padding-top: 15px;
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #899da6;
 }
 .card-footer{
     display: block;
@@ -338,4 +393,36 @@ footer {
 #downloadBtn{
     margin-top: 20px;
     margin-right: 8px;
+}
+@keyframes fadeSlideIn{
+    from{
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.welcome,
+#quizScreen:not(.hidden),
+#loadingScreen:not(.hidden),
+#resultScreen:not(.hidden){
+    animation: fadeSlideIn 0.5x ease forwards;
+}
+.option{
+    transition: all 0.2s ease;
+}
+.option:hover{
+    transform:translateY(-3px);
+}
+.option:hover{
+    transform: translateY(-3px);
+}
+
+.option.selected{
+    transform: scale(1.02);
+}
+button:Active{
+    transform: scale(0.96);
 }
