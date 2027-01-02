@@ -120,6 +120,78 @@ const questions = [
             {text: "Just like last year, atleast I've expected it..", type: "cowboy"},
             {text: "MY BIRTHDAY??? YAYYAYYAYAYAYAYAYAYAY!!!", type: "cool"}
         ]
+    },
+    {
+        question: "A stranger offers you a suspiciously large fish",
+        options: [
+            {text: "Accept it. Free fish is free fish", type:"sleepy"},
+            {text: "Bite their hand off... noone is that kind", type:"cool"},
+            {text: "BEST FRIEND!!!!", type: "silly"},
+            {text: "Steal more than what they offer. I never seen such a large fish before!", type: "explorer"}
+        ]
+    },
+    {
+        question : "Your colony is having a disagreement. What will you do?",
+        options: [
+            {text: "I'll hear everyone out and find a solution", type: "cowboy"},
+            {text: "I'm not here... im just watching the drama", type: "cool"},
+            {text: "EVERYONE RUNNNN THERES A BEAR RUNNING TOWARDS US", type:"silly"},
+            {text: "Maybe we should all just cuddle up and sleep", type: "sleepy"}
+        ]
+    },
+    {
+        question : "You have one hour to prepare on a long journey to find more fish",
+        options: [
+            {text: "Make a checklist. We are NOT forgetting anything", type:"cool"},
+            {text: "Pack me, myself, and I.. we can figure it out later", type : "cowboy"},
+            {text: "can I just stay at home pls", type:"sleepy"},
+            {text: "I already prepared everything from 4 months ago", type:"silly"}
+        ]
+    },
+    {
+        question : "A penguin compliments you, what do you say?",
+        options :[
+            {text: "Thank you!!", type:"silly"},
+            {text: "HEHEHHEEHEHHEHEH I KNOW RIGHT????", type: "cowboy"},
+            {text: "REALLY?? AWW THANK YOUU", type: "cool"},
+            {text: "Are you trying to take my fish?", type: "sleepy"}
+        ]
+    },
+    {
+        question : "You accidentally break your friend's favorite rock",
+        options :[
+            {text: "G-g--gglue??", type: "sleepy"},
+            {text: "OH NOOOO SOMEONE BROKE YOUR FAVORITE ROCK! don't worry I'll chase them for you", type:"cowboy"},
+            {text: "Find the one that looks similar to replace it", type : "cool"},
+            {text: "Haha accident?? THIS IS FOR THE FISH THEY STOLE!!!!",type : "silly"}
+        ]
+    },
+    {
+        question: "What would your friend says to you?",
+        options :[
+            {text:"You are too serious sometimes",type:"cool"},
+            {text:"You never stop talking", type: "cowboy"},
+            {text:"Why can't you be on time", type: "sleepy"},
+            {text:"How can you be so stupid", type: "silly"}
+        ]
+    },
+    {
+        question: "It's the middle of the night and you hear a strange noise outside",
+        options:[
+            {text: "Investigate it immediately, I can't sleep until I know", type:"explorer"},
+            {text: "Wake everyone up.. We have a situation",type :"cowboy"},
+            {text: "I can check it tomorrow..I'm too (yawn) sleepy..", type: "sleepy"},
+            {text: "Sleep outside to establish aura", type: "cool"}
+        ]
+    },
+    {
+        question: "How would you describe yourself?",
+        options: [
+            {text: "Someone has to keep this colony functioning", type: "cool"},
+            {text: "I am unique,amazing, cool, awesome, uhh whats the synonym..oh yeah extraordinary and-"},
+            {text: "If I can marry my bed I would", type:"sleepy"},
+            {text: "I love travelingg!", type: "explorer"}
+        ]
     }
 ];
 const penguins = {
